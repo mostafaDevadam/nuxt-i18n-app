@@ -1,0 +1,14 @@
+{
+  "welcome": "Hello Nuxt + Tailwind!",
+  "description": "This is a multilingual app",
+  "getStarted": "Get Started",
+  "switchLanguage": "Switch Language",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "home": "Home",
+  "about": "About",
+  "contact": "Contact"
+}
